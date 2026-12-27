@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#10100f" />
+    <meta
+      name="description"
+      content="Landing page statis resmi Band Redmist (RΣDMIST), band metalcore asal Kota Tasikmalaya. Full-screen showcase Mini Album, arsip panggung lightbox, official merch, profil personel, dan kartu pos kontak WhatsApp."
+    />
+    <meta property="og:title" content="RΣDMIST — Metalcore, Tasikmalaya" />
+    <meta
+      property="og:description"
+      content="Situs resmi Band Redmist (RΣDMIST) bergaya editorial graphic design: Mini Album Kabut Merah, Live Archive, Official Merch, dan Postcard Contact WhatsApp."
+    />
+    <meta
+      property="og:image"
+      content="/src/assets/images/hero_redmist_stage_1798339157545.jpg"
+    />
+    <title>RΣDMIST — Metalcore, Tasikmalaya</title>
+    <link rel="icon" href="mark.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wdth,wght@62.5..125,300..800&family=GFS+Didot&display=swap"
+    />
+    <link rel="stylesheet" href="style.css?v=2" />
+    <script type="module" src="app.js?v=2"></script>
+  </head>
+  <body>
+    <header class="chrome-header">
+      <a href="#work" class="brand" aria-label="RΣDMIST Beranda">
+        <img src="mark.svg" alt="" width="40" height="40" />
+        <span class="brand-text">
+          <strong>R<span class="reversed-e" aria-hidden="true">E</span>DMIST</strong>
+          <small>Metalcore · Tasikmalaya</small>
+        </span>
+      </a>
+
+      <div class="location" aria-label="Lokasi dan waktu setempat Tasikmalaya">
+        <span>Tasikmalaya, ID</span>
+        <span class="clock-sep" aria-hidden="true"></span>
+        <time id="tasik-clock" datetime="">--:-- WIB</time>
+      </div>
+
+      <nav aria-label="Navigasi utama" class="chrome-nav">
+        <a href="#work" data-nav="work">Karya</a>
+        <a href="#about" data-nav="about">Profil</a>
+        <a href="#contact" data-nav="contact">Kontak <span class="up" aria-hidden="true">↗</span></a>
+      </nav>
+    </header>
+
+    <main id="app-main" tabindex="-1">
+      <noscript>
+        <div class="noscript-box">
+          <h1>RΣDMIST</h1>
+          <p>Aktifkan JavaScript untuk menjelajahi halaman resmi Band Redmist.</p>
+        </div>
+      </noscript>
+    </main>
+
+    <!-- Persistent Floating Audio Bar (only shown while a track is active/playing across views) -->
+    <aside class="mini-deck" id="mini-deck" aria-label="Pemutar audio aktif" hidden>
+      <div class="mini-deck-info">
+        <span class="mini-deck-num" id="mini-deck-num">01</span>
+        <span class="mini-deck-title" id="mini-deck-title">Kabut Merah</span>
+      </div>
+      <div class="mini-deck-controls">
+        <span class="mini-deck-time" id="mini-deck-time">00:00</span>
+        <button type="button" class="deck-btn" id="mini-deck-toggle" aria-label="Jeda atau lanjutkan audio">
+          Jeda
+        </button>
+        <button type="button" class="deck-btn deck-btn-ghost" id="mini-deck-close" aria-label="Hentikan audio">
+          ×
+        </button>
+      </div>
+    </aside>
+
+    <!-- Fullscreen Lightbox Dialog (same native <dialog> craft as the Remix template) -->
+    <dialog class="photo-dialog" id="photo-dialog" aria-label="Dokumentasi foto Band Redmist">
+      <div class="dialog-top">
+        <span class="zoom-count" id="dialog-count">01 / 05</span>
+        <button type="button" class="dialog-btn" id="dialog-close">Tutup ×</button>
+      </div>
+      <div class="dialog-stage">
+        <img id="dialog-img" src="" alt="" referrerpolicy="no-referrer" />
+      </div>
+      <div class="dialog-bottom">
+        <button type="button" class="dialog-btn" id="dialog-prev" aria-label="Foto sebelumnya">←</button>
+        <div class="dialog-caption" role="status">
+          <strong id="dialog-title"></strong>
+          <span id="dialog-meta"></span>
+        </div>
+        <button type="button" class="dialog-btn" id="dialog-next" aria-label="Foto berikutnya">→</button>
+      </div>
+    </dialog>
+
+    <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+  </body>
+</html>

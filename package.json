@@ -1,0 +1,15 @@
+{
+  "name": "redmist-landing-page",
+  "version": "1.0.0",
+  "private": true,
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "node server.mjs",
+    "build": "node build.mjs",
+    "start": "node server.mjs",
+    "lint": "node --check build.mjs && node --check server.mjs && node --check data.js && node --check audio.js && node --check app.js"
+  },
+  "devDependencies": {}
+}

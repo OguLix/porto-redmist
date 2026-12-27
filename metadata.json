@@ -1,0 +1,8 @@
+{
+  "name": "RΣDMIST — Official Landing Page Band Redmist",
+  "description": "Landing page statis resmi Band Redmist (RΣDMIST), band metalcore asal Kota Tasikmalaya. Promo Mini Album dengan audio preview, profil & lineup personel, galeri dokumentasi lightbox, official merch, dan kontak cepat WhatsApp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
